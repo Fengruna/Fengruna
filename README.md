@@ -7,10 +7,10 @@
 
 
 
-<img width="500" height="700" alt="563265fede663936164b5f8104e38bbb" src="https://github.com/user-attachments/assets/2796cab2-674d-4922-b5ca-53da2e6d55f5" />
+<img width="100" height="200" alt="563265fede663936164b5f8104e38bbb" src="https://github.com/user-attachments/assets/2796cab2-674d-4922-b5ca-53da2e6d55f5" />
 
 '' For you, pet? I'd die all over again. ''
-<img width="500" height="700" alt="ff38c6bb13471ed0e7b8197c2fea8c73" src="https://github.com/user-attachments/assets/c3689426-a054-45ef-a4d5-2f8b34a1b9a5" />
+<img width="200" height="350" alt="ff38c6bb13471ed0e7b8197c2fea8c73" src="https://github.com/user-attachments/assets/c3689426-a054-45ef-a4d5-2f8b34a1b9a5" />
 
 
 
