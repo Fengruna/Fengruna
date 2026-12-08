@@ -1,7 +1,7 @@
 °❀⋆.ೃ࿔*:･°❀⋆.ೃ࿔*:･
 ## Hello hello! Welcome ^^
 
-<!--<img width="400" height="500" alt="eb011f67e2f46ddc880b7cf5fb3ede06" src="https://github.com/user-attachments/assets/19e5b2d1-a9be-4ce2-bff6-782d3b0f671d" />
+<img width="400" height="500" alt="eb011f67e2f46ddc880b7cf5fb3ede06" src="https://github.com/user-attachments/assets/19e5b2d1-a9be-4ce2-bff6-782d3b0f671d" />
 
 ^ Annabel Lee is me realest ^^
 
@@ -14,7 +14,8 @@
 
 
 
-- Please look at my strawpage before interacting with me ! 𑄝੭
 
 --> https://edap.straw.page/
-°❀⋆.ೃ࿔*:･°❀⋆.ೃ࿔*:･
+ Please look at my strawpage before interacting with me ! 𑄝੭
+
+ °❀⋆.ೃ࿔*:･°❀⋆.ೃ࿔*:
